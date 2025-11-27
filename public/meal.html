@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>FlowCoach - 식단 생성</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>맞춤 영양사 루미 🐰</h1>
+    <a href="index.html" class="link">← 메인으로</a>
+  </header>
+
+  <section class="card">
+
+    <h2>🥗 나만의 맞춤 식단 생성</h2>
+
+    <label>목표</label>
+    <select id="mealGoal">
+      <option>다이어트</option>
+      <option>근성장</option>
+      <option>체중 유지</option>
+      <option>체력 향상</option>
+    </select>
+
+    <label>현재 체중(kg)</label>
+    <input id="mealWeight" type="number" placeholder="예: 70">
+
+    <label>음식 취향</label>
+    <input id="mealPreference" placeholder="예: 매운 음식 좋아함, 한식 선호">
+
+    <label>알레르기</label>
+    <input id="mealAllergy" placeholder="없으면 없음">
+
+    <button id="mealBtn">식단 생성</button>
+
+    <pre id="mealResult"></pre>
+
+    <button id="saveMealBtn">식단 저장하기</button>
+    <button id="downloadMealPDF">PDF로 저장</button>
+
+  </section>
+
+  <script src="meal.js"></script>
+
+</body>
+</html>

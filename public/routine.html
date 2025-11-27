@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>FlowCoach - 운동 루틴 생성</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>운동 루틴 코치</h1>
+    <a href="index.html" class="link">← 메인으로</a>
+  </header>
+
+  <section class="card">
+
+    <h2>🏋️ 운동 코치 선택</h2>
+
+    <div class="coach-select">
+      <label><input type="radio" name="coach" value="bear"> 🐻 베어 코치 (안정형)</label>
+      <label><input type="radio" name="coach" value="tiger"> 🐯 타이거 코치 (파워형)</label>
+      <label><input type="radio" name="coach" value="fox"> 🦊 폭스 코치 (기술형)</label>
+    </div>
+
+    <label>운동 목표</label>
+    <select id="goal">
+      <option>다이어트</option>
+      <option>근성장</option>
+      <option>체력 향상</option>
+      <option>유지</option>
+    </select>
+
+    <label>운동 레벨</label>
+    <select id="level">
+      <option>초급</option>
+      <option>중급</option>
+      <option>상급</option>
+    </select>
+
+    <label>기간(주)</label>
+    <select id="weeks">
+      <option>2</option>
+      <option>4</option>
+      <option>6</option>
+      <option>8</option>
+    </select>
+
+    <label>사용 가능한 장비</label>
+    <div class="check-group">
+      <label><input type="checkbox" value="덤벨"> 덤벨</label>
+      <label><input type="checkbox" value="매트"> 매트</label>
+      <label><input type="checkbox" value="밴드"> 밴드</label>
+      <label><input type="checkbox" value="바벨"> 바벨</label>
+      <label><input type="checkbox" value="없음"> 없음</label>
+    </div>
+
+    <button id="generateBtn">운동 루틴 생성</button>
+
+    <pre id="result"></pre>
+
+    <button id="saveRoutineBtn">루틴 저장하기</button>
+    <button id="downloadRoutinePDF">PDF로 저장</button>
+
+  </section>
+
+  <script src="routine.js"></script>
+</body>
+</html>
